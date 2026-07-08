@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans), sans-serif;
+  --font-display: var(--font-display), sans-serif;
+  --font-serif: var(--font-serif), serif;
+}
+
+/* Shimmer/Holographic card animations */
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Print CSS Configurations */
+@media print {
+  /* Set printing paper backgrounds */
+  body, html, main {
+    background: #ffffff !important;
+    color: #1e293b !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide elements we do not want to print */
+  footer,
+  header,
+  nav,
+  button,
+  .print-hidden,
+  .no-print,
+  #print-hidden {
+    display: none !important;
+  }
+
+  /* Force print targets to show up */
+  .print-block {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  .print-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1.5rem !important;
+  }
+}

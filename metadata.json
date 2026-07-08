@@ -1,0 +1,6 @@
+{
+  "name": "Mahanagar Rail Passenger Welfare Association",
+  "description": "Community platform for Mahanagar Rail Passenger Welfare Association allowing passengers to register, become members, and participate in discussion forums for rail passenger welfare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
